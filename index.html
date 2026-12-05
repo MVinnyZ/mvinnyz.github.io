@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pilot Flight Time Calculator</title>
+
+
+    <link rel="stylesheet" href="FinalPCSS.css">
+
+   
+    <script src="FinalPScript.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Pilot Flight Time Calculator</h1>
+    </header>
+
+    <main>
+
+        <!-- TIME CALCULATOR -->
+        <section id="calculator">
+
+            <h2>Time</h2>
+
+            <div class="time-container">
+
+                <div class="input-group">
+                    <label for="flightTime">Flight Time (Hrs:Mins)</label>
+
+                    <input
+                        type="text"
+                        id="flightTime"
+                        placeholder="2:30"
+                        maxlength="4"
+                    >
+                </div>
+
+                <span class="arrow">→</span>
+
+                <div class="input-group">
+                    <label for="decimalTime">Decimal Hours</label>
+
+                    <input
+                        type="text"
+                        id="decimalTime"
+                        placeholder="H.M"
+                        readonly
+                    >
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DATE SECTION -->
+        <section id="date-section">
+
+    <div class="date-heading">
+        <h2>Date</h2>
+
+        <button type="button" id="todayButton">
+            Today
+        </button>
+    </div>
+
+    <div class="date-container">
+        <input type="date" id="flightDate">
+    </div>
+
+</section>
+
+
+<!-- ROUTE SECTION -->
+<section id="route-section">
+
+    <h2>Route</h2>
+
+    <p class="route-subheading">
+        (Airport codes are just for major Oregon airfields)
+    </p>
+
+    <!-- AIRPORT CODE LOOKUP -->
+    <div class="airport-lookup">
+
+        <h3>Airport Codes</h3>
+
+        <div class="lookup-container">
+
+            <input
+                type="text"
+                id="airportSearch"
+                placeholder="city or airport name (e.g. Portland)"
+            >
+
+            <button type="button" id="lookupButton">
+                get airport code
+            </button>
+
+        </div>
+
+        <!-- Search results appear here -->
+        <div id="airportResult" aria-live="polite"></div>
+
+    </div>
+
+
+    <!-- DEPARTURE AND DESTINATION, This is where the airport code gets input as the 3 letter code,  -->
+    <div class="route-container">
+
+        <div class="input-group">
+            <label for="departure">Departure Field</label>
+
+            <input
+                type="text"
+                id="departure"
+                placeholder="3 letter airport code"
+                maxlength="3"
+            >
+        </div>
+
+        <div class="input-group">
+            <label for="destination">Arrival Field</label>
+
+            <input
+                type="text"
+                id="destination"
+                placeholder="3 letter airport code"
+                maxlength="3"
+            >
+        </div>
+
+    </div>
+
+</section>
+
+</section>
+
+
+<!-- ADD TO LOG BUTTON -->
+<div class="add-log-container">
+
+    <button type="button" id="addToLogButton">
+        Add to Log
+    </button>
+
+</div>
+
+<!-- HISTORY AND TOTAL HOURS -->
+<div class="bottom-container">
+
+    <!-- FLIGHT HISTORY -->
+    <section id="history-section">
+
+        <h2>History</h2>
+
+        <div id="historyList">
+
+            <p id="emptyMessage">
+                No flights recorded yet.
+            </p>
+
+        </div>
+
+    </section>
+    
+    <!-- TOTAL FLIGHT HOURS -->
+    <section id="total-section">
+
+        <h2>Total Hours</h2>
+
+        <div class="total-box">
+
+            <p id="totalHours">0.00</p>
+
+            <span>Hours</span>
+
+        </div>
+
+    </section>
+
+</div>
+
+
+    </main>
+
+</body>
+</html>

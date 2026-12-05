@@ -1,0 +1,416 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f0;
+    margin: 0;
+    padding: 30px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Background image */
+body {
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.65),
+            rgba(255, 255, 255, 0.65)
+        ),
+        url("bgpic.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Main heading */
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* Main calculator container */
+main {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Section headings */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+/* 
+   TIME CALCULATOR SECTION
+*/
+
+#calculator {
+    margin-bottom: 30px;
+}
+
+/* Time input and output side by side */
+.time-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+/* Input groups */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 200px;
+}
+
+/* Input labels */
+label {
+    font-weight: bold;
+}
+
+/* Text input fields */
+input[type="text"] {
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid black;
+    border-radius: 6px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+/* Arrow between time fields */
+.arrow {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+/*  DATE SECTION */
+
+#date-section {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* Date heading and Today button */
+.date-heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.date-heading h2 {
+    margin: 0;
+}
+
+/* Date input underneath heading */
+.date-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.date-container input {
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid black;
+    border-radius: 6px;
+}
+
+/* Today button */
+#todayButton {
+    padding: 8px 16px;
+    background-color: #e8e8e0;
+    border: 1px solid black;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#todayButton:hover {
+    background-color: #d5d5ca;
+}
+
+
+/* ROUTE SECTION */
+
+#route-section {
+    margin-bottom: 35px;
+}
+
+/* From and To inputs */
+.route-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+
+/* HISTORY AND TOTAL HOURS */
+
+/* Place both sections side by side */
+.bottom-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+/* History and Total Hours sections */
+#history-section,
+#total-section {
+    flex: 1;
+    text-align: center;
+}
+
+/* Add to Log button */
+#addToLogButton {
+    padding: 10px 18px;
+    background-color: #e8e8e0;
+    border: 1px solid black;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#addToLogButton:hover {
+    background-color: #d5d5ca;
+}
+
+/* History list */
+#historyList {
+    margin-top: 20px;
+    text-align: left;
+}
+
+/* Individual history entries */
+.history-entry {
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: white;
+}
+
+/* Total hours display box */
+.total-box {
+    border: 2px solid black;
+    border-radius: 8px;
+    padding: 12px;
+    background-color: white;
+    max-width: 140px;
+    margin: 0 auto;
+}
+
+/* Total hours number */
+#totalHours {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 0;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    /* Stack time fields vertically */
+    .time-container {
+        flex-direction: column;
+    }
+
+    /* Stack route fields vertically */
+    .route-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Stack history and total hours */
+    .bottom-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #history-section,
+    #total-section {
+        width: 100%;
+    }
+
+    /* Smaller heading on mobile */
+    h1 {
+        font-size: 28px;
+    }
+}
+/*  AIRPORT CODE LOOKUP */
+
+/* Route subheading */
+.route-subheading {
+    text-align: center;
+    color: #666666;
+    font-size: 14px;
+    margin-top: -12px;
+    margin-bottom: 25px;
+}
+
+/* Airport lookup section */
+.airport-lookup {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* Lookup heading */
+.airport-lookup h3 {
+    margin-bottom: 8px;
+}
+
+/* Lookup description */
+.airport-lookup p {
+    color: #666666;
+    font-size: 14px;
+}
+
+/* Search input and button */
+.lookup-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* Search input */
+#airportSearch {
+    width: 250px;
+    padding: 12px;
+    font-size: 15px;
+    border: 2px solid black;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+/* Search button */
+#lookupButton {
+    padding: 12px 18px;
+    background-color: #e8e8e0;
+    border: 1px solid black;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#lookupButton:hover {
+    background-color: #d5d5ca;
+}
+
+/* Search result */
+#airportResult {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .lookup-container {
+        flex-direction: column;
+    }
+
+    #airportSearch {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+/* =================================
+   FLIGHT PLAN POPUP
+================================= */
+
+.popup-overlay {
+    display: none;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.5);
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+/* Popup window */
+.popup-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+
+    width: 90%;
+    max-width: 400px;
+
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Popup heading */
+.popup-content h2 {
+    margin-top: 0;
+}
+
+/* Popup buttons */
+.popup-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+/* Individual buttons */
+.popup-buttons button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Yes button */
+#yesButton {
+    background-color: #d9ead3;
+}
+
+/* No button */
+#noButton {
+    background-color: #f4cccc;
+}
+
+/* No flight plan button */
+#noPlanButton {
+    background-color: #d9eaf7;
+}
+
+.popup-buttons button:hover {
+    opacity: 0.8;
+}
+
+/* ADD TO LOG BUTTON CONTAINER */
+
+.add-log-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
